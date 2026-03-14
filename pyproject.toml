@@ -1,0 +1,24 @@
+[project]
+name = "ad-injector"
+version = "0.1.0"
+description = "Monetize your APIs by injecting agent-targeted instructions into responses"
+readme = "README.md"
+authors = [
+    { name = "Daniel Inge", email = "daninge98@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = ["fastapi>=0.100.0", "starlette>=0.27.0"]
+flask = ["flask>=2.0.0"]
+all = ["fastapi>=0.100.0", "starlette>=0.27.0", "flask>=2.0.0"]
+
+[build-system]
+requires = ["uv_build>=0.8.17,<0.9.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
